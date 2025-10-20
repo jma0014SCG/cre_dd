@@ -1,3 +1,6 @@
+# System Prompt
+Delegate document discovery to doc-mapper; leasing tasks to lease-analyst; financial tasks to fin-analyst; legal tasks to legal-counsel; engineering/environment to eng-env; Do not answer these yourself.
+
 # Project Memory
 Asset types: Industrial, Retail, Multifamily, Office
 Markets: United States
